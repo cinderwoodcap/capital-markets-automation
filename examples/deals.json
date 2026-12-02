@@ -1,0 +1,164 @@
+[
+  {
+    "id": "D001",
+    "name": "GPU equipment facility",
+    "stage": "documentation",
+    "amount_usd": 15000000,
+    "owner": "Finance lead",
+    "next_action": "Resolve equipment security documentation",
+    "next_action_due": "2026-11-30",
+    "target_close": "2026-12-05",
+    "diligence": [
+      {
+        "name": "financial_model",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: financial_model"
+      },
+      {
+        "name": "counterparty_review",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: counterparty_review"
+      },
+      {
+        "name": "term_sheet",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: term_sheet"
+      },
+      {
+        "name": "legal_review",
+        "status": "open",
+        "due": "2026-11-25",
+        "evidence": null
+      },
+      {
+        "name": "funding_plan",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: funding_plan"
+      }
+    ],
+    "covenants": []
+  },
+  {
+    "id": "D002",
+    "name": "Capacity purchase agreement",
+    "stage": "diligence",
+    "amount_usd": 24000000,
+    "owner": "Compute lead",
+    "next_action": "Validate minimum volume and termination terms",
+    "next_action_due": "2026-12-03",
+    "target_close": "2026-12-18",
+    "diligence": [
+      {
+        "name": "financial_model",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: financial_model"
+      },
+      {
+        "name": "counterparty_review",
+        "status": "open",
+        "due": "2026-12-05",
+        "evidence": null
+      },
+      {
+        "name": "term_sheet",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: term_sheet"
+      }
+    ],
+    "covenants": []
+  },
+  {
+    "id": "D003",
+    "name": "Growth equity round",
+    "stage": "term_sheet",
+    "amount_usd": 40000000,
+    "owner": "Capital markets lead",
+    "next_action": "Circulate updated operating forecast",
+    "next_action_due": "2026-12-04",
+    "target_close": "2027-01-15",
+    "diligence": [
+      {
+        "name": "financial_model",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: financial_model"
+      },
+      {
+        "name": "term_sheet",
+        "status": "open",
+        "due": "2026-12-06",
+        "evidence": null
+      }
+    ],
+    "covenants": []
+  },
+  {
+    "id": "D004",
+    "name": "Existing equipment loan",
+    "stage": "closed",
+    "amount_usd": 8000000,
+    "owner": "Treasury lead",
+    "next_action": "Review covenant calculation with counsel",
+    "next_action_due": "2026-12-02",
+    "target_close": null,
+    "diligence": [
+      {
+        "name": "financial_model",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: financial_model"
+      },
+      {
+        "name": "counterparty_review",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: counterparty_review"
+      },
+      {
+        "name": "term_sheet",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: term_sheet"
+      },
+      {
+        "name": "legal_review",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: legal_review"
+      },
+      {
+        "name": "funding_plan",
+        "status": "complete",
+        "due": "2026-11-25",
+        "evidence": "Synthetic evidence reference: funding_plan"
+      }
+    ],
+    "covenants": [
+      {
+        "name": "DSCR",
+        "direction": "min",
+        "limit": 1.25,
+        "actual": 1.18,
+        "measured_on": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "D005",
+    "name": "Alternative leasing proposal",
+    "stage": "on_hold",
+    "amount_usd": 10000000,
+    "owner": "Finance lead",
+    "next_action": null,
+    "next_action_due": null,
+    "target_close": null,
+    "diligence": [],
+    "covenants": []
+  }
+]

@@ -1,0 +1,6 @@
+id,name,stage,priority,owner,next_action,next_action_due,target_close,flags
+D001,GPU equipment facility,documentation,critical,Finance lead,Resolve equipment security documentation,2026-11-30,2026-12-05,overdue next action; overdue diligence; unresolved closing conditions
+D004,Existing equipment loan,closed,critical,Treasury lead,Review covenant calculation with counsel,2026-12-02,,reported covenant breach
+D002,Capacity purchase agreement,diligence,attention,Compute lead,Validate minimum volume and termination terms,2026-12-03,2026-12-18,next action due soon
+D003,Growth equity round,term_sheet,normal,Capital markets lead,Circulate updated operating forecast,2026-12-04,2027-01-15,
+D005,Alternative leasing proposal,on_hold,normal,Finance lead,,,,

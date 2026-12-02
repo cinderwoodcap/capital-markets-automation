@@ -1,0 +1,137 @@
+{
+  "as_of": "2026-12-01",
+  "active_face_value_usd": 79000000,
+  "closed_face_value_usd": 8000000,
+  "stage_counts": {
+    "screening": 0,
+    "term_sheet": 1,
+    "diligence": 1,
+    "documentation": 1,
+    "closed": 1,
+    "on_hold": 1
+  },
+  "deals": [
+    {
+      "id": "D001",
+      "name": "GPU equipment facility",
+      "stage": "documentation",
+      "amount_usd": 15000000,
+      "owner": "Finance lead",
+      "next_action": "Resolve equipment security documentation",
+      "next_action_due": "2026-11-30",
+      "target_close": "2026-12-05",
+      "days_to_action": -1,
+      "priority": "critical",
+      "flags": [
+        "overdue next action",
+        "overdue diligence",
+        "unresolved closing conditions"
+      ],
+      "outstanding_required": [
+        "legal_review"
+      ],
+      "overdue_diligence": [
+        "legal_review"
+      ],
+      "unsupported_items": [],
+      "covenants": []
+    },
+    {
+      "id": "D004",
+      "name": "Existing equipment loan",
+      "stage": "closed",
+      "amount_usd": 8000000,
+      "owner": "Treasury lead",
+      "next_action": "Review covenant calculation with counsel",
+      "next_action_due": "2026-12-02",
+      "target_close": null,
+      "days_to_action": 1,
+      "priority": "critical",
+      "flags": [
+        "reported covenant breach"
+      ],
+      "outstanding_required": [],
+      "overdue_diligence": [],
+      "unsupported_items": [],
+      "covenants": [
+        {
+          "name": "DSCR",
+          "direction": "min",
+          "limit": 1.25,
+          "actual": 1.18,
+          "measured_on": "2026-11-30",
+          "headroom": -0.07,
+          "status": "breach"
+        }
+      ]
+    },
+    {
+      "id": "D002",
+      "name": "Capacity purchase agreement",
+      "stage": "diligence",
+      "amount_usd": 24000000,
+      "owner": "Compute lead",
+      "next_action": "Validate minimum volume and termination terms",
+      "next_action_due": "2026-12-03",
+      "target_close": "2026-12-18",
+      "days_to_action": 2,
+      "priority": "attention",
+      "flags": [
+        "next action due soon"
+      ],
+      "outstanding_required": [
+        "counterparty_review",
+        "legal_review",
+        "funding_plan"
+      ],
+      "overdue_diligence": [],
+      "unsupported_items": [],
+      "covenants": []
+    },
+    {
+      "id": "D003",
+      "name": "Growth equity round",
+      "stage": "term_sheet",
+      "amount_usd": 40000000,
+      "owner": "Capital markets lead",
+      "next_action": "Circulate updated operating forecast",
+      "next_action_due": "2026-12-04",
+      "target_close": "2027-01-15",
+      "days_to_action": 3,
+      "priority": "normal",
+      "flags": [],
+      "outstanding_required": [
+        "counterparty_review",
+        "term_sheet",
+        "legal_review",
+        "funding_plan"
+      ],
+      "overdue_diligence": [],
+      "unsupported_items": [],
+      "covenants": []
+    },
+    {
+      "id": "D005",
+      "name": "Alternative leasing proposal",
+      "stage": "on_hold",
+      "amount_usd": 10000000,
+      "owner": "Finance lead",
+      "next_action": null,
+      "next_action_due": null,
+      "target_close": null,
+      "days_to_action": null,
+      "priority": "normal",
+      "flags": [],
+      "outstanding_required": [
+        "financial_model",
+        "counterparty_review",
+        "term_sheet",
+        "legal_review",
+        "funding_plan"
+      ],
+      "overdue_diligence": [],
+      "unsupported_items": [],
+      "covenants": []
+    }
+  ]
+}
